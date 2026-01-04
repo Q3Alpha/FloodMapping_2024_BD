@@ -38,7 +38,7 @@ def run_analysis(country='Bangladesh', district_names=None,
     """
     os.makedirs(output_dir, exist_ok=True)
 
-    init_ee(project='s1s2-479802')
+    init_ee(project='earthengine-geemap')
 
     if district_names is None:
         district_names = [
