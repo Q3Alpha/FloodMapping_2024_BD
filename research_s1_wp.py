@@ -50,7 +50,7 @@ def run_analysis(country='Bangladesh', district_names=None,
     """
     os.makedirs(output_dir, exist_ok=True)
 
-    init_ee(project='Enter Project Id Here')
+    init_ee(project='Project-Id-Here')
 
     if district_names is None:
         district_names = [
@@ -236,11 +236,11 @@ def run_analysis(country='Bangladesh', district_names=None,
         is_college = df['TYPE_norm'].str.contains('college', na=False)
         is_madrasha = df['TYPE_norm'].str.contains('madrash|madrasa|madrasha', na=False)
         school_and_college = df['TYPE_norm'].str.contains('school and college', na=False)
-        is_college = is_college | school_and_college
         is_school = df['TYPE_norm'].str.contains('school', na=False)
+        is_School_or_College = is_college | school_and_college | is_school
         is_other = (~is_school) & (~is_college) & (~is_madrasha) & (df['TYPE_norm'] != '')
 
-        df_col = df[is_college]
+        df_col = df[is_School_or_College]
         df_mad = df[is_madrasha]
         df_other = df[is_other]
 
