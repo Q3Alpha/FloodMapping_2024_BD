@@ -32,7 +32,7 @@ def save_and_open_map(map_obj, filename, open_browser=True):
 
 
 ee.Authenticate()
-ee.Initialize(project='s1s2-479802')
+ee.Initialize(project='Project_ID') # Project ID
 print("Earth Engine Initialized")
 
 # ===============================
