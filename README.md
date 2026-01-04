@@ -1,3 +1,4 @@
+[comment]: # (README.md)
 # Flood Analysis Web Interface
 
 A Flask web application for analyzing flood impact using Sentinel-1 SAR data and WorldPop population data via Google Earth Engine. The UI accepts input for flood dates, country, and districts, then displays interactive maps and summary statistics.
