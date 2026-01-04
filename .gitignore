@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual env
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Geemap/outputs
+*.html
+*.kmz
+*.geojson
+
+# Earth Engine credentials
+ee_credentials.json
+
+# Logs
+*.log
